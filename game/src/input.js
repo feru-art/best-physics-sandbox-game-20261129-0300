@@ -54,6 +54,7 @@ export function attachInput(canvas, game, actions) {
     }
     if (event.key.toLowerCase() === 'r') game.build.angle += Math.PI / 12;
     if (event.key.toLowerCase() === 'b') actions.popCharges();
+    if (event.key.toLowerCase() === 'c') actions.cycleChallenge();
     const digit = Number(event.key);
     if (digit >= 1 && digit <= PART_CATALOG.length) {
       game.build.selectedPart = PART_CATALOG[digit - 1].id;

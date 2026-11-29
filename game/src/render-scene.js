@@ -548,7 +548,7 @@ export function drawChallengeBanner(ctx, game) {
   ctx.fillText(game.mode === 'build' ? 'BUILD MODE' : 'TESTING…', WORLD_WIDTH - 18, 30);
   ctx.fillStyle = '#e8edf5';
   ctx.font = '14px system-ui, sans-serif';
-  ctx.fillText('Click: place · R: rotate · Space: test · B: pop · A/D: drive', WORLD_WIDTH - 18, 54);
+  ctx.fillText('Click: place · R: rotate · Space: test · C: challenge · B: pop · A/D: drive', WORLD_WIDTH - 18, 54);
   if (game.goalDone) {
     ctx.fillStyle = 'rgba(88, 179, 104, 0.92)';
     ctx.fillRect(WORLD_WIDTH / 2 - 300, 84, 600, 58);

@@ -187,6 +187,11 @@ const actions = {
   resetChallenge() {
     game.loadChallenge(game.challenge.id);
   },
+  cycleChallenge() {
+    const index = game.challenges.findIndex((c) => c.id === game.challenge.id);
+    const next = game.challenges[(index + 1) % game.challenges.length];
+    game.loadChallenge(next.id);
+  },
 };
 
 function bootGame() {
